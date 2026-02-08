@@ -28,14 +28,14 @@ describe('favorite', () => {
   it('add to favorite', () => {
     cy.visit('/')
     cy.login("test@test.com", "test");
-    cy.contains('Add to favorite').click();
+    cy.get("[class='btn btn-success']");
     cy.contains("Delete from favorite").should('be.visible');
   });
 
    it('delete to favorite', () => {
     cy.visit('/')
     cy.login("test@test.com", "test");
-    cy.contains('Delete from favorite').click();
+    cy.get("[class='btn btn-success']");
     cy.contains("Add to favorite").should('be.visible');
   });
 

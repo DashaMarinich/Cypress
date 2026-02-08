@@ -1,4 +1,4 @@
 it("Should open the main page", () => {
- cy.visit("localhost:3000");
+ cy.visit('/');
  cy.contains('Books list').should("be.visible");
 })
