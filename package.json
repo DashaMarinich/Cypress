@@ -7,10 +7,10 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test headed config": "npx cypress run --browser chrome --config-file cypress.config.js --headed",
-    "test headless config": "npx cypress run --browser chrome --config-file cypress.config.js --headless",
-    "test headed config mob": "npx cypress run --browser chrome --config-file cypress.mobile.config.js --headed",
-    "test headless config mob": "npx cypress run --browser chrome --config-file cypress.mobile.config.js --headless",
+    "test_headed_config": "npx cypress run --browser chrome --config-file cypress.config.js --headed",
+    "test_headless_config": "npx cypress run --browser chrome --config-file cypress.config.js --headless",
+    "test_headed_config_mob": "npx cypress run --browser chrome --config-file cypress.mobile.config.js --headed",
+    "test_headless_config_mob": "npx cypress run --browser chrome --config-file cypress.mobile.config.js --headless",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
